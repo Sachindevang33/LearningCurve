@@ -1,0 +1,17 @@
+{
+  "target_sparsity": 0.9,
+  "test_acc": 0.9694444444444444,
+  "max_abs_output_diff_dense_vs_sparse": 3.552713678800501e-15,
+  "flops": {
+    "dense_flops": 12257280,
+    "sparse_flops": 1225440,
+    "flop_ratio": 0.0999765037593985,
+    "active_params": 1702,
+    "total_params": 17024,
+    "sparsity": 0.9000234962406015
+  },
+  "wall_clock_dense_s": 9.893699825624935e-05,
+  "wall_clock_sparse_s": 0.0033859380018839147,
+  "wall_clock_speedup": 0.02921996746579572,
+  "note": "FLOP ratio is the honest speedup a real sparse kernel would realise. NumPy wall-clock may favour the dense BLAS path at this scale; we report both without cherry-picking."
+}

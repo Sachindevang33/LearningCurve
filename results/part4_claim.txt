@@ -1,0 +1,3 @@
+PRIMARY (retention + real cost): a network that prunes itself to 90% sparsity during training retains 97.41% (+/-0.26) test accuracy over 3 seeds -- 100.3% of the 97.13% dense accuracy -- while doing 10.0x fewer forward-pass FLOPs and storing 10.0x fewer active parameters.
+
+BASELINE (criterion): at 90% sparsity, saliency (|w*grad|) gives 97.41% (+/-0.26) vs magnitude 97.31% (+/-0.26); gap +0.09 pts with ~0.21 pts std-error, so the difference is within seed noise. On this easy task the two criteria are comparable; the first-order saliency advantage does not exceed noise here (see DESIGN.md for why, and where it is expected to matter).

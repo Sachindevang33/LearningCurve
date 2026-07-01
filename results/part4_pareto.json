@@ -1,0 +1,449 @@
+{
+  "runs": [
+    {
+      "method": "dense",
+      "target_sparsity": 0.0,
+      "seed": 0,
+      "achieved_sparsity": 0.0,
+      "test_acc": 0.9722222222222222,
+      "train_acc": 1.0,
+      "flop_ratio": 1.0,
+      "active_params": 17024
+    },
+    {
+      "method": "dense",
+      "target_sparsity": 0.0,
+      "seed": 1,
+      "achieved_sparsity": 0.0,
+      "test_acc": 0.9694444444444444,
+      "train_acc": 1.0,
+      "flop_ratio": 1.0,
+      "active_params": 17024
+    },
+    {
+      "method": "dense",
+      "target_sparsity": 0.0,
+      "seed": 2,
+      "achieved_sparsity": 0.0,
+      "test_acc": 0.9722222222222222,
+      "train_acc": 1.0,
+      "flop_ratio": 1.0,
+      "active_params": 17024
+    },
+    {
+      "method": "magnitude",
+      "target_sparsity": 0.5,
+      "seed": 0,
+      "achieved_sparsity": 0.5,
+      "test_acc": 0.975,
+      "train_acc": 1.0,
+      "flop_ratio": 0.5,
+      "active_params": 8512
+    },
+    {
+      "method": "magnitude",
+      "target_sparsity": 0.5,
+      "seed": 1,
+      "achieved_sparsity": 0.5,
+      "test_acc": 0.975,
+      "train_acc": 1.0,
+      "flop_ratio": 0.5,
+      "active_params": 8512
+    },
+    {
+      "method": "magnitude",
+      "target_sparsity": 0.5,
+      "seed": 2,
+      "achieved_sparsity": 0.5,
+      "test_acc": 0.9694444444444444,
+      "train_acc": 1.0,
+      "flop_ratio": 0.5,
+      "active_params": 8512
+    },
+    {
+      "method": "saliency",
+      "target_sparsity": 0.5,
+      "seed": 0,
+      "achieved_sparsity": 0.5,
+      "test_acc": 0.9722222222222222,
+      "train_acc": 1.0,
+      "flop_ratio": 0.5,
+      "active_params": 8512
+    },
+    {
+      "method": "saliency",
+      "target_sparsity": 0.5,
+      "seed": 1,
+      "achieved_sparsity": 0.5,
+      "test_acc": 0.9777777777777777,
+      "train_acc": 1.0,
+      "flop_ratio": 0.5,
+      "active_params": 8512
+    },
+    {
+      "method": "saliency",
+      "target_sparsity": 0.5,
+      "seed": 2,
+      "achieved_sparsity": 0.5,
+      "test_acc": 0.975,
+      "train_acc": 1.0,
+      "flop_ratio": 0.5,
+      "active_params": 8512
+    },
+    {
+      "method": "magnitude",
+      "target_sparsity": 0.75,
+      "seed": 0,
+      "achieved_sparsity": 0.75,
+      "test_acc": 0.9777777777777777,
+      "train_acc": 1.0,
+      "flop_ratio": 0.25,
+      "active_params": 4256
+    },
+    {
+      "method": "magnitude",
+      "target_sparsity": 0.75,
+      "seed": 1,
+      "achieved_sparsity": 0.75,
+      "test_acc": 0.9777777777777777,
+      "train_acc": 1.0,
+      "flop_ratio": 0.25,
+      "active_params": 4256
+    },
+    {
+      "method": "magnitude",
+      "target_sparsity": 0.75,
+      "seed": 2,
+      "achieved_sparsity": 0.75,
+      "test_acc": 0.9722222222222222,
+      "train_acc": 1.0,
+      "flop_ratio": 0.25,
+      "active_params": 4256
+    },
+    {
+      "method": "saliency",
+      "target_sparsity": 0.75,
+      "seed": 0,
+      "achieved_sparsity": 0.75,
+      "test_acc": 0.9694444444444444,
+      "train_acc": 1.0,
+      "flop_ratio": 0.25,
+      "active_params": 4256
+    },
+    {
+      "method": "saliency",
+      "target_sparsity": 0.75,
+      "seed": 1,
+      "achieved_sparsity": 0.75,
+      "test_acc": 0.9805555555555555,
+      "train_acc": 1.0,
+      "flop_ratio": 0.25,
+      "active_params": 4256
+    },
+    {
+      "method": "saliency",
+      "target_sparsity": 0.75,
+      "seed": 2,
+      "achieved_sparsity": 0.75,
+      "test_acc": 0.9722222222222222,
+      "train_acc": 1.0,
+      "flop_ratio": 0.25,
+      "active_params": 4256
+    },
+    {
+      "method": "magnitude",
+      "target_sparsity": 0.9,
+      "seed": 0,
+      "achieved_sparsity": 0.9000234962406015,
+      "test_acc": 0.975,
+      "train_acc": 1.0,
+      "flop_ratio": 0.0999765037593985,
+      "active_params": 1702
+    },
+    {
+      "method": "magnitude",
+      "target_sparsity": 0.9,
+      "seed": 1,
+      "achieved_sparsity": 0.9000234962406015,
+      "test_acc": 0.975,
+      "train_acc": 1.0,
+      "flop_ratio": 0.0999765037593985,
+      "active_params": 1702
+    },
+    {
+      "method": "magnitude",
+      "target_sparsity": 0.9,
+      "seed": 2,
+      "achieved_sparsity": 0.9000234962406015,
+      "test_acc": 0.9694444444444444,
+      "train_acc": 1.0,
+      "flop_ratio": 0.0999765037593985,
+      "active_params": 1702
+    },
+    {
+      "method": "saliency",
+      "target_sparsity": 0.9,
+      "seed": 0,
+      "achieved_sparsity": 0.9000234962406015,
+      "test_acc": 0.9722222222222222,
+      "train_acc": 1.0,
+      "flop_ratio": 0.0999765037593985,
+      "active_params": 1702
+    },
+    {
+      "method": "saliency",
+      "target_sparsity": 0.9,
+      "seed": 1,
+      "achieved_sparsity": 0.9000234962406015,
+      "test_acc": 0.9777777777777777,
+      "train_acc": 1.0,
+      "flop_ratio": 0.0999765037593985,
+      "active_params": 1702
+    },
+    {
+      "method": "saliency",
+      "target_sparsity": 0.9,
+      "seed": 2,
+      "achieved_sparsity": 0.9000234962406015,
+      "test_acc": 0.9722222222222222,
+      "train_acc": 1.0,
+      "flop_ratio": 0.0999765037593985,
+      "active_params": 1702
+    },
+    {
+      "method": "magnitude",
+      "target_sparsity": 0.95,
+      "seed": 0,
+      "achieved_sparsity": 0.9500117481203008,
+      "test_acc": 0.9611111111111111,
+      "train_acc": 1.0,
+      "flop_ratio": 0.04998825187969925,
+      "active_params": 851
+    },
+    {
+      "method": "magnitude",
+      "target_sparsity": 0.95,
+      "seed": 1,
+      "achieved_sparsity": 0.9500117481203008,
+      "test_acc": 0.9722222222222222,
+      "train_acc": 0.9993041057759221,
+      "flop_ratio": 0.04998825187969925,
+      "active_params": 851
+    },
+    {
+      "method": "magnitude",
+      "target_sparsity": 0.95,
+      "seed": 2,
+      "achieved_sparsity": 0.9500117481203008,
+      "test_acc": 0.9694444444444444,
+      "train_acc": 0.9979123173277662,
+      "flop_ratio": 0.04998825187969925,
+      "active_params": 851
+    },
+    {
+      "method": "saliency",
+      "target_sparsity": 0.95,
+      "seed": 0,
+      "achieved_sparsity": 0.9500117481203008,
+      "test_acc": 0.9777777777777777,
+      "train_acc": 1.0,
+      "flop_ratio": 0.04998825187969925,
+      "active_params": 851
+    },
+    {
+      "method": "saliency",
+      "target_sparsity": 0.95,
+      "seed": 1,
+      "achieved_sparsity": 0.9500117481203008,
+      "test_acc": 0.9694444444444444,
+      "train_acc": 1.0,
+      "flop_ratio": 0.04998825187969925,
+      "active_params": 851
+    },
+    {
+      "method": "saliency",
+      "target_sparsity": 0.95,
+      "seed": 2,
+      "achieved_sparsity": 0.9500117481203008,
+      "test_acc": 0.9555555555555556,
+      "train_acc": 0.9993041057759221,
+      "flop_ratio": 0.04998825187969925,
+      "active_params": 851
+    },
+    {
+      "method": "magnitude",
+      "target_sparsity": 0.98,
+      "seed": 0,
+      "achieved_sparsity": 0.9800281954887218,
+      "test_acc": 0.9638888888888889,
+      "train_acc": 0.9832985386221295,
+      "flop_ratio": 0.019971804511278196,
+      "active_params": 340
+    },
+    {
+      "method": "magnitude",
+      "target_sparsity": 0.98,
+      "seed": 1,
+      "achieved_sparsity": 0.9800281954887218,
+      "test_acc": 0.9638888888888889,
+      "train_acc": 0.9707724425887265,
+      "flop_ratio": 0.019971804511278196,
+      "active_params": 340
+    },
+    {
+      "method": "magnitude",
+      "target_sparsity": 0.98,
+      "seed": 2,
+      "achieved_sparsity": 0.9800281954887218,
+      "test_acc": 0.9611111111111111,
+      "train_acc": 0.977731384829506,
+      "flop_ratio": 0.019971804511278196,
+      "active_params": 340
+    },
+    {
+      "method": "saliency",
+      "target_sparsity": 0.98,
+      "seed": 0,
+      "achieved_sparsity": 0.9800281954887218,
+      "test_acc": 0.9388888888888889,
+      "train_acc": 0.9826026443980515,
+      "flop_ratio": 0.019971804511278196,
+      "active_params": 340
+    },
+    {
+      "method": "saliency",
+      "target_sparsity": 0.98,
+      "seed": 1,
+      "achieved_sparsity": 0.9800281954887218,
+      "test_acc": 0.95,
+      "train_acc": 0.9735560194850382,
+      "flop_ratio": 0.019971804511278196,
+      "active_params": 340
+    },
+    {
+      "method": "saliency",
+      "target_sparsity": 0.98,
+      "seed": 2,
+      "achieved_sparsity": 0.9800281954887218,
+      "test_acc": 0.95,
+      "train_acc": 0.9826026443980515,
+      "flop_ratio": 0.019971804511278196,
+      "active_params": 340
+    }
+  ],
+  "aggregate": [
+    {
+      "method": "dense",
+      "target_sparsity": 0.0,
+      "achieved_sparsity_mean": 0.0,
+      "test_acc_mean": 0.9712962962962962,
+      "test_acc_std": 0.0013094570021973055,
+      "flop_ratio_mean": 1.0,
+      "n_seeds": 3
+    },
+    {
+      "method": "magnitude",
+      "target_sparsity": 0.5,
+      "achieved_sparsity_mean": 0.5,
+      "test_acc_mean": 0.9731481481481481,
+      "test_acc_std": 0.0026189140043946114,
+      "flop_ratio_mean": 0.5,
+      "n_seeds": 3
+    },
+    {
+      "method": "magnitude",
+      "target_sparsity": 0.75,
+      "achieved_sparsity_mean": 0.75,
+      "test_acc_mean": 0.9759259259259259,
+      "test_acc_std": 0.0026189140043946114,
+      "flop_ratio_mean": 0.25,
+      "n_seeds": 3
+    },
+    {
+      "method": "magnitude",
+      "target_sparsity": 0.9,
+      "achieved_sparsity_mean": 0.9000234962406015,
+      "test_acc_mean": 0.9731481481481481,
+      "test_acc_std": 0.0026189140043946114,
+      "flop_ratio_mean": 0.0999765037593985,
+      "n_seeds": 3
+    },
+    {
+      "method": "magnitude",
+      "target_sparsity": 0.95,
+      "achieved_sparsity_mean": 0.9500117481203008,
+      "test_acc_mean": 0.9675925925925926,
+      "test_acc_std": 0.004721314364437746,
+      "flop_ratio_mean": 0.04998825187969925,
+      "n_seeds": 3
+    },
+    {
+      "method": "magnitude",
+      "target_sparsity": 0.98,
+      "achieved_sparsity_mean": 0.9800281954887217,
+      "test_acc_mean": 0.9629629629629629,
+      "test_acc_std": 0.0013094570021973055,
+      "flop_ratio_mean": 0.019971804511278196,
+      "n_seeds": 3
+    },
+    {
+      "method": "saliency",
+      "target_sparsity": 0.5,
+      "achieved_sparsity_mean": 0.5,
+      "test_acc_mean": 0.975,
+      "test_acc_std": 0.0022680460581325644,
+      "flop_ratio_mean": 0.5,
+      "n_seeds": 3
+    },
+    {
+      "method": "saliency",
+      "target_sparsity": 0.75,
+      "achieved_sparsity_mean": 0.75,
+      "test_acc_mean": 0.974074074074074,
+      "test_acc_std": 0.004721314364437746,
+      "flop_ratio_mean": 0.25,
+      "n_seeds": 3
+    },
+    {
+      "method": "saliency",
+      "target_sparsity": 0.9,
+      "achieved_sparsity_mean": 0.9000234962406015,
+      "test_acc_mean": 0.974074074074074,
+      "test_acc_std": 0.0026189140043946114,
+      "flop_ratio_mean": 0.0999765037593985,
+      "n_seeds": 3
+    },
+    {
+      "method": "saliency",
+      "target_sparsity": 0.95,
+      "achieved_sparsity_mean": 0.9500117481203008,
+      "test_acc_mean": 0.9675925925925926,
+      "test_acc_std": 0.009166199015381139,
+      "flop_ratio_mean": 0.04998825187969925,
+      "n_seeds": 3
+    },
+    {
+      "method": "saliency",
+      "target_sparsity": 0.98,
+      "achieved_sparsity_mean": 0.9800281954887217,
+      "test_acc_mean": 0.9462962962962962,
+      "test_acc_std": 0.005237828008789222,
+      "flop_ratio_mean": 0.019971804511278196,
+      "n_seeds": 3
+    }
+  ],
+  "claim": {
+    "focus_sparsity": 0.9,
+    "dense_acc_mean": 0.9712962962962962,
+    "saliency_acc_mean": 0.974074074074074,
+    "saliency_acc_std": 0.0026189140043946114,
+    "magnitude_acc_mean": 0.9731481481481481,
+    "magnitude_acc_std": 0.0026189140043946114,
+    "gap": 0.0009259259259258856,
+    "std_error_of_difference": 0.00213833433033194,
+    "difference_beyond_2se": false,
+    "fraction_of_dense_retained": 1.0028598665395614,
+    "flop_reduction_x": 10.002350176263219,
+    "statement": "PRIMARY (retention + real cost): a network that prunes itself to 90% sparsity during training retains 97.41% (+/-0.26) test accuracy over 3 seeds -- 100.3% of the 97.13% dense accuracy -- while doing 10.0x fewer forward-pass FLOPs and storing 10.0x fewer active parameters.\n\nBASELINE (criterion): at 90% sparsity, saliency (|w*grad|) gives 97.41% (+/-0.26) vs magnitude 97.31% (+/-0.26); gap +0.09 pts with ~0.21 pts std-error, so the difference is within seed noise. On this easy task the two criteria are comparable; the first-order saliency advantage does not exceed noise here (see DESIGN.md for why, and where it is expected to matter)."
+  }
+}

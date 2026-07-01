@@ -1,0 +1,25 @@
+[project]
+name = "aqua-self-pruning"
+version = "0.1.0"
+description = "A from-scratch reverse-mode autodiff engine and a neural network that prunes itself while training, under a hard compute budget."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26,<3.0",
+    "scikit-learn>=1.3",
+    "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["engine", "nn", "optim", "prune", "train"]

@@ -1,0 +1,13 @@
+# Core numerics. The autodiff engine, optimizer, pruning and training loop
+# are all implemented on top of NumPy only.
+numpy>=1.26,<3.0
+
+# Allowed ONLY for loading a standard dataset (sklearn.datasets.load_digits)
+# and for train/test splitting. Never used for models, gradients or training.
+scikit-learn>=1.3
+
+# Plots for the Part 4 Pareto curve.
+matplotlib>=3.7
+
+# Test runner for the gradient-check and masked-weight suites.
+pytest>=7.0
